@@ -4,6 +4,8 @@ import { ArrowRight } from "lucide-react";
 import api from "../services/api";
 import ProductCard from "../components/ProductCard";
 import SectionTitle from "../components/SectionTitle";
+import bannerImg from "../assets/banner.png";
+
 export default function Home() {
   const [products, setProducts] = useState([]);
 
@@ -13,23 +15,8 @@ export default function Home() {
 
   return (
     <>
-      <section className="hero hero-brand">
-        <div className="hero-stage">
-          <div className="hero-figure hero-figure-left" aria-hidden="true">
-            <div className="hoodie"></div>
-          </div>
-
-          <div className="hero-brand-card">
-            <div className="brand-v">V</div>
-            <div className="brand-name">VICAM <span>SPORTS</span></div>
-            <div className="brand-line"><span>MODERN</span> • <span>BOLD</span> • <span>CLEAN</span></div>
-            <div className="brand-phone">0336.28.68.79</div>
-          </div>
-
-          <div className="hero-figure hero-figure-right" aria-hidden="true">
-            <div className="shirt"></div>
-          </div>
-        </div>
+      <section className="hero-brand">
+        <img src={bannerImg} alt="VICAM SPORTS Banner" style={{ width: "100%", height: "auto", display: "block" }} />
       </section>
 
       <section className="container section">
