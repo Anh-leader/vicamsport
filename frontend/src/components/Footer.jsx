@@ -1,13 +1,14 @@
 import React from "react";
 import { ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
+import logo from "../assets/logo.jpg";
 
 export default function Footer() {
   return (
     <footer className="footer">
       <div className="footer-grid container">
         <div>
-          <div className="brand footer-brand">VICAM <span>SPORT</span></div>
+          <div className="brand footer-brand"><img src={logo} alt="VICAM SPORT" className="brand-logo" /></div>
           <p>Performance clothing for everyday movement.</p>
         </div>
         <div>

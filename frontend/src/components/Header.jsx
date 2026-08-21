@@ -4,6 +4,7 @@ import { Search, ShoppingBag, UserRound, Menu, X } from "lucide-react";
 import { useState } from "react";
 import { useCart } from "../context/CartContext";
 import { useAuth } from "../context/AuthContext";
+import logo from "../assets/logo.jpg";
 
 export default function Header() {
   const { count } = useCart();
@@ -23,8 +24,7 @@ export default function Header() {
       <div className="topbar">MIỄN PHÍ SHIP CHO CÁC ĐƠN HÀNG TỪ 1.000.000₫</div>
       <header className="header">
         <Link to="/" className="brand">
-          <span className="brand-mark">V</span>
-          <span className="brand-word">VICAM <span>SPORT</span></span>
+          <img src={logo} alt="VICAM SPORT" className="brand-logo" />
         </Link>
 
         <nav className={`nav ${open ? "nav-open" : ""}`}>
