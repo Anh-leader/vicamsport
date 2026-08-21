@@ -1,0 +1,11 @@
+import React from "react";
+import { ArrowRight } from "lucide-react";
+export default function SectionTitle({ eyebrow, title, description }) {
+  return (
+    <div className="section-title">
+      {eyebrow && <span>{eyebrow}</span>}
+      <h2>{title}</h2>
+      {description && <p>{description}</p>}
+    </div>
+  );
+}

@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:17
+    container_name: vicam-sport-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: vicam_sport
+      POSTGRES_USER: vicam
+      POSTGRES_PASSWORD: vicam_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - vicam_postgres_data:/var/lib/postgresql/data
+
+volumes:
+  vicam_postgres_data:
